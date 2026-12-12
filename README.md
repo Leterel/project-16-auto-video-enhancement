@@ -96,3 +96,13 @@ Siehe [LICENSE](LICENSE). Die vorhandene Repository-Lizenz bleibt unverändert.
 ---
 
 **Projekt 16 · Konzeptdokumentation · Stand: November 2026**
+
+## Dokumentationsabgleich (12.12.2026)
+
+**Repository-Zweck:** Projekt 16 · Auto Video Enhancement — Automatisierte Medienverarbeitung mit Videokomprimierung, Audio-Normalisierung, Stabilisierung, Rauschreduzierung und adaptivem Streaming.
+
+**Erfasste Sprachen:** nicht ausgewiesen. Der Dateibaum enthält 2 Dateien. Dies ist eine Bestandsaufnahme, kein Build- oder Laufzeitnachweis.
+
+**Plattformen:** Die oben dokumentierten Ziele und Einschränkungen bleiben maßgeblich; keine pauschale Flutter-Migration oder zusätzliche Plattformfreigabe.
+
+**Website/Hosting:** Keine Homepage in den Repository-Metadaten eingetragen; bestehende Hosting-Angaben oben bleiben maßgeblich.
